@@ -1,4 +1,13 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="servelab"></p>
+
 # servelab: an LLM inference engine from scratch
+
+[![tests](https://github.com/mmd607/llm-inference-engine/actions/workflows/tests.yml/badge.svg)](https://github.com/mmd607/llm-inference-engine/actions/workflows/tests.yml)
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![Licence](https://img.shields.io/badge/licence-MIT-2f7a54)
+
+[Exactness first](#1-exactness-first) · [Static vs continuous batching](#4-static-vs-continuous-batching) · [Speculative decoding](#5-speculative-decoding) · [Caveats](#caveats) · [Run it](#run-it)
 
 Serving a language model fast is mostly not about the model. It is about what happens around it: caching keys and values instead of recomputing them, laying that cache out in memory so it does not waste space, batching requests that arrive at different times, and spending a cheap model's guesses to save an expensive model's steps.
 
